@@ -1,8 +1,8 @@
 #include <ESP8266WiFi.h>                    // LIB FOR WiFi
 #include "wifi.h"
 
-const char * ssid = "OnePlus 5";             // SSID OF WLAN
-const char * pwd = "88888888";              // PASSWORD OF WLAN
+const char * ssid = "SSID";             // SSID OF WLAN
+const char * pwd = "PWD";              // PASSWORD OF WLAN
 const int udpPort = 2001;                   // PORT OF UDP
 
 ///////////////////////////////////////////////////////////
